@@ -1,0 +1,36 @@
+.joke-container {
+  width: 450px;
+  color:white;
+  margin: 60px auto;
+  text-align: center;
+  background: #150c94;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(18, 9, 9, 0.1);
+}
+
+.joke-box {
+  background: #2c3979;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 12px;
+  font-size: 18px;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  padding: 12px 20px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
